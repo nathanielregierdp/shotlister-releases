@@ -5,6 +5,15 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.24.1</title>
+      <pubDate>Tue, 01 Dec 2026 18:17:22 -0800</pubDate>
+      <sparkle:version>3135</sparkle:version>
+      <sparkle:shortVersionString>0.24.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;&lt;li&gt;Photos and scans from Scout, the iPhone field app, wait in the Scout Inbox and are never cleared by Delete Unused, however long they sit there unfiled.&lt;/li&gt;&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.24.1/Project-Studio-0.24.1.zip" length="24162766" type="application/octet-stream" sparkle:edSignature="Hl9W9NqEIl9r8RhD7tf46DCI+ThLrItG2cTPTpmwJAvBM47iJcHTv1Etb2LEa3uIe5L7+/NBg3CeLLYymvBLDw==" />
+    </item>
+    <item>
       <title>0.24.0</title>
       <pubDate>Wed, 18 Nov 2026 15:18:36 -0800</pubDate>
       <sparkle:version>3019</sparkle:version>
