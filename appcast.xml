@@ -5,6 +5,23 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.25.0</title>
+      <pubDate>Wed, 02 Dec 2026 21:10:26 -0800</pubDate>
+      <sparkle:version>3182</sparkle:version>
+      <sparkle:shortVersionString>0.25.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Scout frames hung on a scene wait in its tray: Make Shot turns one into a shot (picture, camera, lens and focal filled in), or Keep it as a reference, or Remove it. On the Mac, iPhone and portal.&lt;/li&gt;
+&lt;li&gt;References boards can be cut into sections with a title and a "why" line, and any two pictures can be joined by a line.&lt;/li&gt;
+&lt;li&gt;Captions are typed in place: double-click the words under a photo.&lt;/li&gt;
+&lt;li&gt;Photos copy, paste and drag out as real files; Show in Finder and Open in Preview use the Google Drive original, several at once in Column view.&lt;/li&gt;
+&lt;li&gt;Space opens and closes a photo like Quick Look; the arrow keys always move between photos; zoom feels like Preview; press C to crop.&lt;/li&gt;
+&lt;li&gt;Sync with Drive is on by default for boards, like locations.&lt;/li&gt;
+&lt;li&gt;The Script tab no longer cuts a scene short at a line like CLICK. or CUT TO BLACK.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.25.0/Project-Studio-0.25.0.zip" length="24457149" type="application/octet-stream" sparkle:edSignature="QC0UJd/KEJ27K2Y/xtbx7jPxO5hI+UjDvdb6Ij4VQGGpI0TK/q+9+V+2q+S4+5Y7qJ5YRo/U1k9c8Nn7afoPDw==" />
+    </item>
+    <item>
       <title>0.24.1</title>
       <pubDate>Tue, 01 Dec 2026 18:17:22 -0800</pubDate>
       <sparkle:version>3135</sparkle:version>
