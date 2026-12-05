@@ -5,6 +5,25 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.26.0</title>
+      <pubDate>Sat, 05 Dec 2026 11:20:16 -0800</pubDate>
+      <sparkle:version>3394</sparkle:version>
+      <sparkle:shortVersionString>0.26.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Note to Crew: pick shots, scenes, location photos, board pictures, diagrams or script lines and send them as one note to the shoot, a department or chosen people.&lt;/li&gt;
+&lt;li&gt;References: a line can join any number of pictures under one label; hover or click a line to light it and its pictures; section headers stand out as bands.&lt;/li&gt;
+&lt;li&gt;References: ⌘A picks every picture, ⌘C ⌘V copies them to another board, Option-drag copies; moving or dragging many pictures no longer freezes or crashes Studio.&lt;/li&gt;
+&lt;li&gt;Scenes filter and search by their own tags.&lt;/li&gt;
+&lt;li&gt;Clearing a shoot's dates takes them off Studio's days, with a warning first when scenes are scheduled.&lt;/li&gt;
+&lt;li&gt;Script import: unnumbered scenes that fill a numbering gap take the missing numbers.&lt;/li&gt;
+&lt;li&gt;Table pictures appear as they load.&lt;/li&gt;
+&lt;li&gt;One sign-in for all the apps (Enter Code, Sent to …); the old shared password is gone.&lt;/li&gt;
+&lt;li&gt;Faster, quieter sync with the server.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.26.0/Project-Studio-0.26.0.zip" length="24835224" type="application/octet-stream" sparkle:edSignature="070cbUXpoOx1b+fTwBU2Vb3dJGHuh+M6PRy5hDH5f9G/umTFn/yDeYxAL/bdRmDdEBLOYElYEHwgJhLyQb35Ag==" />
+    </item>
+    <item>
       <title>0.25.0</title>
       <pubDate>Wed, 02 Dec 2026 21:10:26 -0800</pubDate>
       <sparkle:version>3182</sparkle:version>
