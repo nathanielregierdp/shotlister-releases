@@ -5,6 +5,23 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.27.0</title>
+      <pubDate>Sun, 13 Dec 2026 22:42:26 -0800</pubDate>
+      <sparkle:version>4282</sparkle:version>
+      <sparkle:shortVersionString>0.27.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Account corner at the bottom of the sidebar: your name, Account Settings and Sign Out. Signed In devices fold after a few; Show More opens the rest.&lt;/li&gt;
+&lt;li&gt;Script Type per project: Screenplay or Flexible. A Flexible project lists Sections in the sidebar, with Add Shot beside each section's title and Group by Location.&lt;/li&gt;
+&lt;li&gt;Shoots: Location is a city picker, with your recent cities first.&lt;/li&gt;
+&lt;li&gt;Backup sheets: a project's sheets show in Project Settings with Open in Drive.&lt;/li&gt;
+&lt;li&gt;Studio finds a project's Drive folder by its Drive ID, wherever it sits.&lt;/li&gt;
+&lt;li&gt;Update Required shows when the server needs a newer Studio.&lt;/li&gt;
+&lt;li&gt;Scroll bars no longer flash when a window opens.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.27.0/Project-Studio-0.27.0.zip" length="25545570" type="application/octet-stream" sparkle:edSignature="m8TvODvKRRdkYHvcacg5agEqVH+txFtH4hT9AMzdgAJYAzZaX8o5Fr/x/showuZAZ3D7usIvZHdLfsiwl2bRBw==" />
+    </item>
+    <item>
       <title>0.26.0</title>
       <pubDate>Sat, 05 Dec 2026 11:20:16 -0800</pubDate>
       <sparkle:version>3394</sparkle:version>
