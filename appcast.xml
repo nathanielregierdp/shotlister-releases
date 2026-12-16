@@ -5,6 +5,21 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.28.1</title>
+      <pubDate>Wed, 16 Dec 2026 10:46:44 -0800</pubDate>
+      <sparkle:version>4843</sparkle:version>
+      <sparkle:shortVersionString>0.28.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Diagrams: new controls (house switches, lamp row, Mixed in the field), Sun and North shown correctly, rulers start Tiny, and sheet text no longer gets cut off.&lt;/li&gt;
+&lt;li&gt;Spec sheet: a camera with no body yet stays put, a new camera takes the first free letter, and long lens notes are kept whole.&lt;/li&gt;
+&lt;li&gt;Sign-in: the code step is clearer and fits on the smallest iPhone, with Continue Offline when there is no connection.&lt;/li&gt;
+&lt;li&gt;Remove Draft: labels no longer all capitals; camera chip text easier to read in dark mode.&lt;/li&gt;
+&lt;li&gt;Archived locations no longer stay open after a move.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.28.1/Project-Studio-0.28.1.zip" length="26705417" type="application/octet-stream" sparkle:edSignature="QAzT1HOTpilCYj4oqa3YetVUoaUjpg9LbKnrmk7q5KViz5y6RBX+Wqg2TihXkPN8PGY+Bv+XKCLDs4v3hDs7DA==" />
+    </item>
+    <item>
       <title>0.28.0</title>
       <pubDate>Tue, 15 Dec 2026 21:56:26 -0800</pubDate>
       <sparkle:version>4467</sparkle:version>
