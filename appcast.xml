@@ -5,6 +5,26 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.28.0</title>
+      <pubDate>Tue, 15 Dec 2026 21:56:26 -0800</pubDate>
+      <sparkle:version>4467</sparkle:version>
+      <sparkle:shortVersionString>0.28.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Undo after a text box closes no longer quits Studio.&lt;/li&gt;
+&lt;li&gt;Pick lists by shoot: camera, lens, filters and modifiers show the gear of the shot's own shoot first. All Shoots opens the rest.&lt;/li&gt;
+&lt;li&gt;Camera column: Delete removes the camera itself.&lt;/li&gt;
+&lt;li&gt;Columns keep the width they are dragged to.&lt;/li&gt;
+&lt;li&gt;Whole shots can be selected while a column is sorted.&lt;/li&gt;
+&lt;li&gt;Separate Scripts: a project can hold several scripts side by side. The sidebar shows where each one starts, and Import asks which script a draft belongs to.&lt;/li&gt;
+&lt;li&gt;New Project: Project, Set Up and Details, in three steps.&lt;/li&gt;
+&lt;li&gt;Remove Draft: undoing an import keeps every day, shoot, section and note changed since.&lt;/li&gt;
+&lt;li&gt;Location photos that arrive late show without a restart.&lt;/li&gt;
+&lt;li&gt;Archiving, renaming or moving a project in Projects Console updates its Drive folder in Studio.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.28.0/Project-Studio-0.28.0.zip" length="26027109" type="application/octet-stream" sparkle:edSignature="GVOm11LvqMHvpoTw9SkLOakejSwdCvo8cxUfMCZsdHwp11PAEyUL0+IRb3XLPFMaRZ1vHm4kUg5UYtI0oErlCQ==" />
+    </item>
+    <item>
       <title>0.27.0</title>
       <pubDate>Sun, 13 Dec 2026 22:42:26 -0800</pubDate>
       <sparkle:version>4282</sparkle:version>
