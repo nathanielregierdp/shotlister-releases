@@ -5,6 +5,17 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.28.3</title>
+      <pubDate>Wed, 16 Dec 2026 15:29:08 -0800</pubDate>
+      <sparkle:version>4870</sparkle:version>
+      <sparkle:shortVersionString>0.28.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;People on a diagram keep their true size on big plans.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.28.3/Project-Studio-0.28.3.zip" length="26707750" type="application/octet-stream" sparkle:edSignature="BWzs0dF/mKg97O2j1RTY7w3HaLWBtOQBuc19xXe8/MkUmbAmnjCRkwAelgecNVVaG26nTxN7rs0bQi70c8DeBQ==" />
+    </item>
+    <item>
       <title>0.28.2</title>
       <pubDate>Wed, 16 Dec 2026 14:10:32 -0800</pubDate>
       <sparkle:version>4868</sparkle:version>
