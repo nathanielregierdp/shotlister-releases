@@ -5,6 +5,17 @@
     <description>Shot lists, storyboards and locations.</description>
     <language>en</language>
     <item>
+      <title>0.28.4</title>
+      <pubDate>Wed, 16 Dec 2026 17:40:40 -0800</pubDate>
+      <sparkle:version>4875</sparkle:version>
+      <sparkle:shortVersionString>0.28.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;People on a diagram: View &amp;gt; People. Update every copy of Studio before editing diagrams.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycolor/shotlister-releases/releases/download/v0.28.4/Project-Studio-0.28.4.zip" length="26676636" type="application/octet-stream" sparkle:edSignature="5GeTic06x2QawjFQ8GFq9FBM9Vhb93q8nsYMbiX+WVne27YMAaQtSQMcs5tQWgvhH/Dao2n7yO0cVDLbMi1TDw==" />
+    </item>
+    <item>
       <title>0.28.3</title>
       <pubDate>Wed, 16 Dec 2026 15:29:08 -0800</pubDate>
       <sparkle:version>4870</sparkle:version>
